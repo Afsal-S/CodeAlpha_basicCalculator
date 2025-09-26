@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator-wrapper">
+            <!-- Header -->
+            <div class="header">
+                <div class="title-section">
+                    <svg class="calculator-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="4" y="2" width="16" height="20" rx="2"/>
+                        <line x1="8" y1="6" x2="16" y2="6"/>
+                        <line x1="16" y1="10" x2="16" y2="10"/>
+                        <line x1="12" y1="10" x2="12" y2="10"/>
+                        <line x1="8" y1="10" x2="8" y2="10"/>
+                        <line x1="16" y1="14" x2="16" y2="14"/>
+                        <line x1="12" y1="14" x2="12" y2="14"/>
+                        <line x1="8" y1="14" x2="8" y2="14"/>
+                        <line x1="16" y1="18" x2="16" y2="18"/>
+                        <line x1="12" y1="18" x2="12" y2="18"/>
+                        <line x1="8" y1="18" x2="8" y2="18"/>
+                    </svg>
+                    <h1>Calculator</h1>
+                </div>
+                
+            </div>
+
+            <!-- Calculator -->
+            <div class="calculator">
+                <!-- Display -->
+                <div class="display-container">
+                    <div class="display">
+                        <div class="current-value" id="display">0</div>
+                        <div class="operation-display" id="operation-display"></div>
+                    </div>
+                </div>
+
+                <!-- Button Grid -->
+                <div class="button-grid">
+                    <!-- Row 1 -->
+                    <button class="btn special-btn clear-btn" data-action="clear">Clear</button>
+                    <button class="btn special-btn" data-action="backspace">⌫</button>
+                    <button class="btn operator-btn" data-operation="÷">÷</button>
+
+                    <!-- Row 2 -->
+                    <button class="btn number-btn" data-number="7">7</button>
+                    <button class="btn number-btn" data-number="8">8</button>
+                    <button class="btn number-btn" data-number="9">9</button>
+                    <button class="btn operator-btn" data-operation="×">×</button>
+
+                    <!-- Row 3 -->
+                    <button class="btn number-btn" data-number="4">4</button>
+                    <button class="btn number-btn" data-number="5">5</button>
+                    <button class="btn number-btn" data-number="6">6</button>
+                    <button class="btn operator-btn" data-operation="-">−</button>
+
+                    <!-- Row 4 -->
+                    <button class="btn number-btn" data-number="1">1</button>
+                    <button class="btn number-btn" data-number="2">2</button>
+                    <button class="btn number-btn" data-number="3">3</button>
+                    <button class="btn operator-btn plus-btn" data-operation="+">+</button>
+
+                    <!-- Row 5 -->
+                    <button class="btn number-btn zero-btn" data-number="0">0</button>
+                    <button class="btn number-btn" data-action="decimal">.</button>
+                    <button class="btn equals-btn" data-action="calculate">=</button>
+                </div>
+
+               
+            </div>
+
+            <!-- Footer -->
+            
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
